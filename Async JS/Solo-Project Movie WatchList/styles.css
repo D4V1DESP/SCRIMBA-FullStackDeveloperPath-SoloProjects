@@ -1,0 +1,230 @@
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+Pro:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700;1,900&display=swap');
+
+:root {
+    /* Colors from Figma */
+    --lightTextColor: #FFFFFF;
+    --darkTextColor: #0E0E0E;
+}
+
+*, *::before, *::after  {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Source Sans Pro', sans-serif;
+}
+
+main {
+    position: relative;
+    z-index: 2;
+    margin-top: -20px; /* This will pull the main content up */
+}
+
+header {
+    background-image: linear-gradient( rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7) ), url("./images/header-image.png");
+    background-size: cover;
+    background-position: top;
+    height: 25vh;
+    position: relative;
+    z-index: 2;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 6em 3em;
+    color: var(--lightTextColor);
+}
+
+h1 {
+    font-size: 2.5rem;
+}
+
+.header-container > a {
+    color: var(--lightTextColor);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.search-container {
+    display: flex;
+    justify-content: center;
+    position: relative;
+    margin: 0 auto 2em;
+    width: 424px;
+    background: white;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.search-container > input {
+    width: 100%;
+    height: 36px;
+    border-radius: 5px 0 0 5px;
+    border: 1px solid #D1D5DB;
+    padding-left: 35px;
+}
+
+.search-container > .search-icon {
+    position: absolute;
+    left: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #9CA3AF;
+    font-size: 20px;
+    z-index: 1;
+    pointer-events: none; /* Makes the icon non-interactive */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.search-container > button {
+    width: 142px;
+    height: 36px;
+    border-radius: 0 5px 5px 0;
+    border: 1px solid #D1D5DB;
+    cursor: pointer;
+    background-color: #F9FAFB;
+}
+
+#movie-container {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 1em;
+}
+
+.movie-card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1em;
+    padding: 3em;
+}
+
+.movie-card img {
+    width: 100px;
+    height: 150px;
+}
+
+.movie-info-container {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5em;
+    color:#9CA3AF
+}
+
+.movie-topInfo {
+    display: flex;
+    align-items: center;
+    gap: 1.5em;
+    color: var(--darkTextColor);
+}
+
+.movie-topInfo > p {
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+}
+
+.movie-topInfo > p > span{
+    color: rgb(255, 230, 0);
+}
+
+.movie-midInfo {
+    display: flex;
+    align-items: center;
+    gap: 1.5em;
+    color: #111827;
+}
+
+hr {
+    border: 0.5px solid #E5E7EB;
+    width: 90%;
+}
+
+/* Watchlist Button */
+.watchlist-button {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 6px 12px;
+    border: 1px solid #E5E7EB;
+    border-radius: 4px;
+    background: white;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    color: #1F2937;
+    font-size: 0.9rem;
+}
+
+.watchlist-button:hover {
+    background: #F3F4F6;
+    border-color: #D1D5DB;
+}
+
+.watchlist-button .material-icons {
+    font-size: 1.1em;
+}
+
+.watchlist-button.added {
+    background: #ECFDF5;
+    border-color: #10B981;
+    color: #065F46;
+}
+
+.watchlist-button.added .material-icons {
+    color: #10B981;
+}
+
+/* Notification */
+.notification {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 12px 24px;
+    border-radius: 4px;
+    color: white;
+    font-weight: 500;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    z-index: 1000;
+    opacity: 0;
+    animation: slideIn 0.3s ease-out forwards;
+}
+
+.notification.success {
+    background: #10B981;
+}
+
+.notification.error {
+    background: #EF4444;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translate(-50%, 20px);
+    }
+    to {
+        opacity: 1;
+        transform: translate(-50%, 0);
+    }
+}
+
+.fade-out {
+    animation: fadeOut 0.3s ease-out forwards;
+}
+
+@keyframes fadeOut {
+    from {
+        opacity: 1;
+        transform: translate(-50%, 0);
+    }
+    to {
+        opacity: 0;
+        transform: translate(-50%, -20px);
+    }
+}

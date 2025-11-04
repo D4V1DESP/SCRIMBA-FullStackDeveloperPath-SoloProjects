@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+    <head>
+        <title>Color Scheme Generator</title>
+        <link rel="stylesheet" href="./styles.css">
+    </head>
+    <body>
+        <header>
+            <div class="container">
+            <input type="color" name="color" id="color">
+            <select name="colorType" id="colorType">
+                <option value="monochrome">Monochrome</option>
+                <option value="monochrome-dark">Monochrome-dark</option>
+                <option value="monochrome-light">Monochrome-light</option>
+                <option value="analogic">Analogic</option>
+                <option value="complement">Complement</option>
+                <option value="analogic-complement">Analogic-complement</option>
+                <option value="triadic">Triadic</option>
+              </select>
+            <button id="button">Get color scheme</button>
+            </div>
+        </header>
+        <main>
+            <div class="color-scheme">
+                <div class="color-container">
+                    <div class="color-rectangle"></div>
+                    <span class="color-hex">#FFFFFF</span>
+                </div>
+                <div class="color-container">
+                    <div class="color-rectangle"></div>
+                    <span class="color-hex">#FFFFFF</span>
+                </div>
+                <div class="color-container">
+                    <div class="color-rectangle"></div>
+                    <span class="color-hex">#FFFFFF</span>
+                </div>
+                <div class="color-container">
+                    <div class="color-rectangle"></div>
+                    <span class="color-hex">#FFFFFF</span>
+                </div>
+                <div class="color-container">
+                    <div class="color-rectangle"></div>
+                    <span class="color-hex">#FFFFFF</span>
+                </div>
+            </div>
+            <div id="popup">
+                <p>Color copied to clipboard</p>
+            </div>
+        </main>
+        <script src="index.js"></script>
+    </body>
+</html>
