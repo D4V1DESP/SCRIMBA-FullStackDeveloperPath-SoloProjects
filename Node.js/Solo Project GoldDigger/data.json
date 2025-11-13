@@ -1,0 +1,79 @@
+[
+  {
+    "investmentAmount": "1231",
+    "price": "3378.40",
+    "goldAmount": "0.36",
+    "date": "Thu Nov 13 2025 17:44:40",
+    "comment": "Thu Nov 13 2025 17:44:40, amount paid: 1231, price per Oz: 3378.40, gold sold: 0.36"
+  },
+  {
+    "investmentAmount": "1231421",
+    "price": "3882.99",
+    "goldAmount": "317.13",
+    "date": "Thu Nov 13 2025 17:44:42",
+    "comment": "Thu Nov 13 2025 17:44:42, amount paid: 1231421, price per Oz: 3882.99, gold sold: 317.13"
+  },
+  {
+    "investmentAmount": "12314",
+    "price": "2180.86",
+    "goldAmount": "5.65",
+    "date": "Thu Nov 13 2025 17:46:38",
+    "comment": "Thu Nov 13 2025 17:46:38, amount paid: 12314, price per Oz: 2180.86, gold sold: 5.65"
+  },
+  {
+    "investmentAmount": "123145",
+    "price": "3184.65",
+    "goldAmount": "38.67",
+    "date": "Thu Nov 13 2025 17:47:21",
+    "comment": "Thu Nov 13 2025 17:47:21, amount paid: 123145, price per Oz: 3184.65, gold sold: 38.67"
+  },
+  {
+    "investmentAmount": "900",
+    "price": "2654.22",
+    "goldAmount": "0.34",
+    "date": "Thu Nov 13 2025 17:47:29",
+    "comment": "Thu Nov 13 2025 17:47:29, amount paid: 900, price per Oz: 2654.22, gold sold: 0.34"
+  },
+  {
+    "investmentAmount": "222",
+    "price": "3010.92",
+    "goldAmount": "0.07",
+    "date": "Thu Nov 13 2025 17:47:56",
+    "comment": "Thu Nov 13 2025 17:47:56, amount paid: 222, price per Oz: 3010.92, gold sold: 0.07"
+  },
+  {
+    "investmentAmount": "1000",
+    "price": "3000",
+    "goldAmount": "0.33",
+    "date": "Thu Nov 13 2025 17:49:43",
+    "comment": "Thu Nov 13 2025 17:49:43, amount paid: 1000, price per Oz: 3000, gold sold: 0.33"
+  },
+  {
+    "investmentAmount": "31231",
+    "price": "3307.13",
+    "goldAmount": "9.44",
+    "date": "Thu Nov 13 2025 17:51:47",
+    "comment": "Thu Nov 13 2025 17:51:47, amount paid: 31231, price per Oz: 3307.13, gold sold: 9.44"
+  },
+  {
+    "investmentAmount": "3689",
+    "price": "3043.43",
+    "goldAmount": "1.21",
+    "date": "Thu Nov 13 2025 17:52:52",
+    "comment": "Thu Nov 13 2025 17:52:52, amount paid: 3689, price per Oz: 3043.43, gold sold: 1.21"
+  },
+  {
+    "investmentAmount": "1231231231",
+    "price": "3927.74",
+    "goldAmount": "313470.66",
+    "date": "Thu Nov 13 2025 17:54:38",
+    "comment": "Thu Nov 13 2025 17:54:38, amount paid: 1231231231, price per Oz: 3927.74, gold sold: 313470.66"
+  },
+  {
+    "investmentAmount": "100.98",
+    "price": "3038.33",
+    "goldAmount": "0.03",
+    "date": "Thu Nov 13 2025 18:02:22",
+    "comment": "Thu Nov 13 2025 18:02:22, amount paid: 100.98, price per Oz: 3038.33, gold sold: 0.03"
+  }
+]
